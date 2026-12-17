@@ -86,5 +86,21 @@ Bangun tabel di startup ~0,01–0,03 ms.
 - STATUS.md
 - main.ts
 
-Bundle + kit check: belum — bagian koordinator.
+## Bundle + kit check (koordinator, 17 Des 18:40 WIB)
+
+- Bundle: ~/workspace/makefun/entries/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9-bundle.tar.gz
+  (138.751 byte, sha256 32fed0326d85c82224dc7b9054f21a59b7cc28755fc02b56371ecaa8aa90c900;
+  2 sesi: builder 6f0e4f7a + koordinator f871a6f5, system prompt uploaded,
+  --prompt-origin other --prompt-via "Muse app chat (scheduled bounty-watch run)")
+- Kit check (kit segar, commit 16a815ad): 16 passed, 1 failed, 5 skipped,
+  5 checked at submission. Satu-satunya FAIL thinking_priced (0 usage rows —
+  biasa untuk worker; agen utama re-bundle --muse-usage sebelum submit).
+  thinking_reproduces 94,7% (162/171), thinking_revised PASS,
+  transcripts_run_record PASS.
+- Verifikasi independen koordinator: 3 contoh kit byte-equal, About benar,
+  HEAD lokal = remote sebelum commit STATUS ini; submit pakai HEAD
+  lokal=remote terakhir (cek `git rev-parse HEAD`).
+- Catatan: API key Make.fun kedaluwarsa sejak 16 Des — submit tertahan
+  reconnect oleh pengguna.
+
 SIAP SUBMIT — menunggu agen utama
